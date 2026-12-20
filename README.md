@@ -80,15 +80,27 @@
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=minseok-ai&show_icons=true&theme=transparent&hide_border=true&title_color=000000&text_color=000000&icon_color=000000" alt="GitHub Stats">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=minseok-ai&show_icons=true&theme=dark&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=minseok-ai&show_icons=true&theme=default&hide_border=true">
+    <img src="https://github-readme-stats.vercel.app/api?username=minseok-ai&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=minseok-ai&theme=transparent&hide_border=true&background=ffffff00&ring=000000&fire=000000&currStreakNum=000000&currStreakLabel=000000&sideNums=000000&sideLabels=000000&dates=000000" alt="GitHub Streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=minseok-ai&theme=dark&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=minseok-ai&theme=default&hide_border=true">
+    <img src="https://streak-stats.demolab.com/?user=minseok-ai&theme=default&hide_border=true" alt="GitHub Streak">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=minseok-ai&theme=transparent&color=000000&line=000000&point=000000&hide_border=true&title_color=000000" alt="Contribution Graph">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://grag.rodriaum.com/graph?username=minseok-ai&theme=github-dark&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://grag.rodriaum.com/graph?username=minseok-ai&theme=github&hide_border=true">
+    <img src="https://grag.rodriaum.com/graph?username=minseok-ai&theme=github&hide_border=true" alt="Contribution Graph">
+  </picture>
 </p>
 
 ---
