@@ -10,10 +10,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/-Physics_%26_Semiconductor-000000?style=flat-square&labelColor=000000" alt="Physics & Semiconductor">
-  <img src="https://img.shields.io/badge/-Deep_Tech_Strategy-000000?style=flat-square&labelColor=000000" alt="Deep Tech Strategy">
-  <img src="https://img.shields.io/badge/-Founder_%40_A1trategize-000000?style=flat-square&labelColor=000000" alt="Founder">
-  <img src="https://img.shields.io/badge/-R%26D_Intern_%40_KAIST_NNFC-000000?style=flat-square&labelColor=000000" alt="R&D Intern">
-  <img src="https://img.shields.io/badge/-Patent_Inventor-000000?style=flat-square&labelColor=000000" alt="Patent Inventor">
+  <img src="https://img.shields.io/badge/-A1_Firms-000000?style=flat-square&labelColor=000000" alt="A1 Firms">
+  <img src="https://img.shields.io/badge/-Ex--Research_Intern_%40_KAIST_NNFC-000000?style=flat-square&labelColor=000000" alt="Ex-Research Intern @ KAIST NNFC">
+  <img src="https://img.shields.io/badge/-2_Sole--Inventor_Patent_Filings-000000?style=flat-square&labelColor=000000" alt="2 Sole-Inventor Patent Filings">
+  <img src="https://img.shields.io/badge/-KSNT_1st_Author_%C2%B7_AAiCON_Best_Paper-000000?style=flat-square&labelColor=000000" alt="KSNT 1st Author · AAiCON Best Paper">
 </p>
 
 ---
@@ -22,10 +22,10 @@
 
 <p align="center">
   <a href="https://github.com/minseok-ai"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/"><img src="https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/minseok-ai/"><img src="https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://minseoksong.com"><img src="https://img.shields.io/badge/-minseoksong.com-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Personal site"></a>
-  <a href="https://a1trategize.com"><img src="https://img.shields.io/badge/-A1trategize-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="A1trategize"></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/-Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://minseoksong.com/a1-firm"><img src="https://img.shields.io/badge/-A1_Firms-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="A1 Firms"></a>
+  <a href="mailto:contact@minseoksong.com"><img src="https://img.shields.io/badge/-Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
@@ -34,11 +34,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/-Python-000000?style=flat-square&logo=python&logoColor=white&labelColor=000000" alt="Python">
-  <img src="https://img.shields.io/badge/-FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white&labelColor=000000" alt="FastAPI">
   <img src="https://img.shields.io/badge/-TypeScript-000000?style=flat-square&logo=typescript&logoColor=white&labelColor=000000" alt="TypeScript">
-  <img src="https://img.shields.io/badge/-React-000000?style=flat-square&logo=react&logoColor=white&labelColor=000000" alt="React">
   <img src="https://img.shields.io/badge/-Astro-000000?style=flat-square&logo=astro&logoColor=white&labelColor=000000" alt="Astro">
-  <img src="https://img.shields.io/badge/-DAG_Orchestration-000000?style=flat-square&labelColor=000000" alt="DAG Orchestration">
+  <img src="https://img.shields.io/badge/-React-000000?style=flat-square&logo=react&logoColor=white&labelColor=000000" alt="React">
+  <img src="https://img.shields.io/badge/-Unity_%2F_C%23-000000?style=flat-square&logo=unity&logoColor=white&labelColor=000000" alt="Unity / C#">
+  <img src="https://img.shields.io/badge/-Gemini-000000?style=flat-square&logo=googlegemini&logoColor=white&labelColor=000000" alt="Gemini">
+  <img src="https://img.shields.io/badge/-Multi--LLM_%C2%B7_RAG_%C2%B7_MCP-000000?style=flat-square&labelColor=000000" alt="Multi-LLM · RAG · MCP">
+  <img src="https://img.shields.io/badge/-MATLAB-000000?style=flat-square&labelColor=000000" alt="MATLAB">
+  <img src="https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white&labelColor=000000" alt="Vercel">
   <img src="https://img.shields.io/badge/-Git-000000?style=flat-square&logo=git&logoColor=white&labelColor=000000" alt="Git">
 </p>
 
@@ -46,31 +49,31 @@
 
 ## Featured Projects
 
-**[A1trategize Strategy Intelligence OS](https://a1trategize.com)** &nbsp;·&nbsp; An enterprise B2B strategy system that automates the generation of logically flawless consulting reports through user intent-based dynamic prompt expansion and adaptive collaboration between heterogeneous Large Language Models (LLMs).
+### A1 Firms
+
+**[A1trategize](https://minseoksong.com/projects#project-a1trategize)** &nbsp;·&nbsp; A multi-LLM cross-verification web app where heterogeneous LLMs split research, drafting, and critique while checking cited URLs in real time to reduce hallucinations and dead links. Sole-inventor patent filed (KR 10-2026-0009508).
+
+**[A1tudio](https://minseoksong.com/a1-firm#a1tudio-sealed)** &nbsp;·&nbsp; A Windows desktop app (A1tudio.exe) that novelizes staged 3D character scenes into long-form prose. A Unity C# bridge extracts structured scene timelines (staging, gaze, facial blendshapes, prop interactions), combined with character-setting vector RAG, Gemini prefix caching with 429/503 fallback, a rule-based Korean prose linter (MCP), and an 8-octant 3D PAD emotional memory model.
+
+**[RA1](https://minseoksong.com/projects)** &nbsp;·&nbsp; An edge robotics control architecture that gates idle AI/NPU blocks to save battery power and prevents collisions via a camera-and-haptic safety interlock. Sole-inventor patent filed (KR 10-2026-0015575).
 
 <p align="center">
-  <a href="https://a1trategize.com">
-    <img src="https://img.shields.io/badge/-Live_at_a1trategize.com-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site">
+  <a href="https://minseoksong.com/a1-firm">
+    <img src="https://img.shields.io/badge/-Explore_A1_Firms-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore A1 Firms">
   </a>
 </p>
 
-**[Dual-Engine Strategy Portfolio & Curation Engine](https://minseoksong.com)** &nbsp;·&nbsp; Designed and built this high-fidelity personal portfolio architecture using Astro, featuring dynamic dark/light mode synchronization, integrated data validation schemas, and an embedded signal curation pipeline.
+### Research & Engineering
 
-<p align="center">
-  <a href="https://minseoksong.com">
-    <img src="https://img.shields.io/badge/-Live_at_minseoksong.com-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site">
-  </a>
-</p>
+**[Cleanroom Recipe Web App](https://minseoksong.com/projects)** &nbsp;·&nbsp; At KAIST NNFC, adapted the multi-LLM verification logic to public cleanroom equipment specs so AI-drafted process recipes stay within real tool limits, output as standard run-sheets.
 
-**[A1ntuitize Vision Memory Engine](#)** &nbsp;·&nbsp; Developing a 3D coordinate memory system that maps real-world visual impressions into emotion-vector particles, then uses attention, repetition, entropy, and Ebbinghaus-style decay to model intuition.
+**[Planar Micro-Battery Fabrication](https://minseoksong.com/projects)** &nbsp;·&nbsp; Wafer cleaning, photolithography, and sputter deposition for in-plane (IDE) micro-battery electrodes at KAIST NNFC, plus a photo-process guide to reduce wafer breakage.
 
-**[RA1 Edge Robotics Control System](#)** &nbsp;·&nbsp; Conceptualized a physics-inspired edge robotics architecture that treats model activation as vector resonance, gates NPU power accordingly, and counters physical hallucination through 3D volume-based multi-layer verification.
+**[Ultrasonic Glucose Monitoring](https://minseoksong.com/projects)** &nbsp;·&nbsp; Non-invasive glucose sensing via ultrasonic velocity analysis at KRISS. Presented as 1st Author at KSNT.
 
-**[Planar Micro-Battery Architecture](#)** &nbsp;·&nbsp; Developing next-generation micro-batteries via planar interdigitated cell architecture to mitigate electrolyte degradation.
+**[Fluorescence Explosives Detection AI](https://minseoksong.com/projects)** &nbsp;·&nbsp; Developed a 1D-CNN and LSTM hybrid model to process environmental and photoluminescence data for nitro-group sensing at CNU, achieving a 51.4% MSE reduction.
 
-**[Ultrasonic Glucose Monitoring](#)** &nbsp;·&nbsp; Led independent research on non-invasive glucose monitoring using ultrasonic velocity analysis. Presented as 1st Author at KSNT.
-
-**[Fluorescence Explosives Detection AI](#)** &nbsp;·&nbsp; Developed a 1D-CNN and LSTM hybrid model to process environmental and photoluminescence data, achieving 51.4% MSE reduction.
+**[Dual-Engine Portfolio & Curation Engine](https://minseoksong.com)** &nbsp;·&nbsp; This personal portfolio, built with Astro on Vercel, featuring dark/light sync, schema-validated content, an embedded A1trategize preview, and the on-device A1-Chan assistant.
 
 ---
 
@@ -92,26 +95,33 @@
 
 ## About
 
-I am currently an R&D Intern at KAIST NNFC and Founder of A1trategize, with a strong foundation in Physics and Semiconductor-Energy Convergence Science from Chungnam National University. My recent work involves designing interdigitated electrochemical devices and developing autonomous robot control systems. I've also successfully self-filed two patents combining deep tech engineering with legal strategy. 
+"Why is a physics major doing planning?" That is the question I hear most often. Studying quantum and solid-state physics, I kept wondering whether classroom equations could work in practice — which led me from startup competitions back into research labs at CNU IQS, KRISS, and KAIST NNFC, and then into building my own software.
 
-From utilizing ultrasound velocity for non-invasive glucose monitoring to engineering smart noise enforcement signs using open innovation, I continuously aim to resolve critical technical gaps through structured data and applied logic.
+Frustrated by AI hallucinations and dead links, I coded a multi-LLM cross-checking web app (A1trategize) and filed a patent with a patent attorney's guidance, then adapted it during my KAIST NNFC internship to match real cleanroom equipment specs. Today, A1 Firms groups my software builds, sole-inventor patent filings, and ongoing experiments across multi-LLM verification, 3D scene-to-novelization, and edge robotics.
 
 "My strength is Proactive Execution—transforming complex technical challenges into valuable Deep Tech strategies. I want to be someone who values hands-on experience over just words."
 
-## Current Work
+## Record
 
-**R&D Intern — KAIST NNFC** &nbsp;·&nbsp; Apr 2026 – Present
-Developing next-generation micro-batteries via planar interdigitated cell architecture.
+- **2** sole-inventor Korean patent filings (multi-LLM verification, edge robotics)
+- **2** conference outputs — KSNT 1st-author poster, AAiCON Best Paper
+- **6** awards — 4 product & patent planning, 2 applied AI
 
-**Founder — A1trategize** &nbsp;·&nbsp; Jan 2026 – Present
-Digital Transformation & Business Consulting. Self-filed two independent patents.
+## Experience
 
-## Background
+**A1 Firms** &nbsp;·&nbsp; 2026 – Present
+Building A1trategize, A1tudio, and RA1; two sole-inventor patent filings.
 
-**Chungnam National University, BS — Physics (Semiconductor-Energy Convergence Science)** &nbsp;·&nbsp; Mar 2017 – Feb 2026
+**Research Intern — KAIST NNFC** &nbsp;·&nbsp; Apr 2026 – Jun 2026
+Micro-battery photolithography and sputtering; built an equipment-checked run-sheet web app.
 
-**RA & Collaborator — KRISS** &nbsp;·&nbsp; Jul 2024 – Nov 2024
-Independent research on non-invasive glucose monitoring using ultrasonic velocity analysis.
+**Research Intern & Visiting Researcher — KRISS** &nbsp;·&nbsp; Jul 2024 – Nov 2024
+Cross-axis ultrasonic testing and non-invasive glucose sensing (KSNT 1st-author poster).
 
-**URA — Chungnam National University** &nbsp;·&nbsp; Mar 2024 – Aug 2024
-Optical Analysis Research on Air-Suction High-Sensitivity Nitro Group Sensor.
+**Undergraduate Student Researcher — CNU IQS** &nbsp;·&nbsp; Mar 2024 – Aug 2024
+Evaluated lightweight neural network models to correct optical sensor drift.
+
+## Education
+
+**Chungnam National University** &nbsp;·&nbsp; Mar 2017 – Feb 2026
+B.S. in Physics · Microdegree in Semiconductor-Energy Convergence Science (Graduated)
